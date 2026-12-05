@@ -1,0 +1,18 @@
+{
+    "__version__": "1.4.0",
+    "chat.disableAIFeatures": true,
+    "editor.inlineSuggest.enabled": false,
+    "editor.minimap.enabled": false,
+    "extensions.ignoreRecommendations": true,
+    "files.hotExit": "off",
+    "html.suggest.html5": true,
+    "js/ts.suggest.enabled": true,
+    "telemetry.telemetryLevel": "off",
+    "window.restoreWindows": "none",
+    "workbench.editor.restoreViewState": false,
+    "workbench.enableExperiments": false,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.settings.enableNaturalLanguageSearch": false,
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false
+}
